@@ -108,6 +108,41 @@ const ui = {
     badge_forbidden: "Avoid",
     no_results_1: "No results found for",
     no_results_2: "If in doubt, avoid the food during recovery and ask your doctor.",
+    why_title: "Why This Works",
+    why_1_title: "Your Liver is Overloaded",
+    why_1_text: "When you eat sugar, refined carbs, and unhealthy fats, your liver converts them into fat. Over time, fat builds up in the liver, causing inflammation, swelling, and pain that can radiate to surrounding organs.",
+    why_2_title: "This Diet Removes the Cause",
+    why_2_text: "By eliminating fructose, processed foods, and saturated fats, you stop feeding the cycle that creates liver fat. Your liver can finally begin to clear the accumulated fat instead of adding more.",
+    why_3_title: "These Foods Actively Heal",
+    why_3_text: "Omega-3 fish, olive oil, vegetables, and spices like turmeric don\u2019t just avoid harm \u2014 they actively reduce inflammation, lower liver enzymes (ALT/AST), and help your liver repair itself. Studies show 7% weight loss can resolve the inflammation entirely.",
+    tab_faq: "FAQ",
+    faq_title: "Frequently Asked Questions",
+    faq_q1: "How long until the pain goes away?",
+    faq_a1: "Most people start feeling less pain within 2\u20134 weeks of strict diet changes as inflammation begins to decrease. However, full recovery takes 2\u20136 months depending on severity. The liver is one of the few organs that can regenerate, but it needs time and the right conditions. If pain worsens or doesn\u2019t improve after 4 weeks, see your doctor.",
+    faq_q2: "Is this diet forever?",
+    faq_a2: "No. This is a <strong>strict recovery diet</strong> for 2\u20136 months while your liver heals. After recovery, you can transition to a regular Mediterranean diet which is less restrictive but still avoids processed foods, excessive sugar, and alcohol. Some forbidden foods can be reintroduced in small amounts once your liver enzymes normalize. Work with your doctor to determine when.",
+    faq_q3: "What if I slip up and eat something forbidden?",
+    faq_a3: "One bad meal won\u2019t undo your progress. The damage to your liver happened over months or years, not from a single meal. What matters is the overall pattern. If you slip up, don\u2019t punish yourself \u2014 just go back to the recovery diet for your next meal. The goal is consistency, not perfection.",
+    faq_q4: "Why is fruit juice forbidden if whole fruit is OK?",
+    faq_a4: "When you eat a whole orange, the fiber slows down fructose absorption, giving your liver time to process it gradually. A glass of orange juice removes the fiber and delivers a concentrated fructose hit straight to your liver \u2014 metabolically, it\u2019s almost identical to soda. One glass of juice can contain the sugar of 4\u20136 oranges. Always eat whole fruit instead.",
+    faq_q5: "Why is diet soda also forbidden? It has no sugar.",
+    faq_a5: "Artificial sweeteners disrupt gut bacteria, which directly affects liver health through the gut-liver axis. Studies show that just 1 diet soda per day increases NAFLD risk by up to 60%. They also trick your body into expecting sugar, which can worsen insulin resistance \u2014 a key driver of fatty liver disease. Stick to water, black coffee, and unsweetened tea.",
+    faq_q6: "Why is red meat forbidden but chicken is OK?",
+    faq_a6: "Red meat (beef, pork, lamb) is significantly higher in saturated fat than skinless chicken or turkey breast. Research from the European Association for the Study of the Liver found that high red meat consumption is directly associated with NAFLD progression and insulin resistance. Skinless poultry is lean enough to be safe during recovery.",
+    faq_q7: "Can I eat at restaurants during recovery?",
+    faq_a7: "It\u2019s difficult but possible. Most restaurant food is cooked with butter, excess oil, and salt. Your safest options are: grilled fish or chicken, steamed vegetables, salads with olive oil and vinegar (no creamy dressings), and brown rice if available. Avoid fried anything, cream sauces, bread baskets, and desserts. Ask how things are cooked before ordering.",
+    faq_q8: "Why is honey forbidden if it's natural?",
+    faq_a8: "\u201cNatural\u201d doesn\u2019t mean safe for your liver. Honey is roughly 40% fructose \u2014 the same sugar that makes high fructose corn syrup so damaging. Your liver processes fructose the same way regardless of the source. Agave is even worse at 70\u201390% fructose. During strict recovery, all concentrated sweeteners must be eliminated.",
+    faq_q9: "Do I need to take supplements?",
+    faq_a9: "This diet provides most nutrients you need. However, some supplements have evidence for NAFLD: <strong>Vitamin E</strong> (800 IU/day, recommended by AASLD for non-diabetic NASH patients) and <strong>Omega-3 fish oil</strong> if you don\u2019t eat enough fatty fish. <strong>Do not</strong> self-supplement \u2014 high-dose vitamin E carries risks. Talk to your doctor about what\u2019s appropriate for your specific case.",
+    faq_q10: "Should I exercise too, or is diet enough?",
+    faq_a10: "Both together work much better than diet alone. Research shows that exercise improves NAFLD even without weight loss by reducing liver fat directly. Aim for 150\u2013200 minutes/week of moderate activity (brisk walking, cycling, swimming). Start gently if you\u2019re in pain. Even 20\u201330 minute daily walks make a measurable difference. Resistance training (weights, bodyweight exercises) is equally effective.",
+    faq_q11: "Why does my liver pain sometimes feel like kidney pain?",
+    faq_a11: "The liver sits in the upper right abdomen, tucked under the ribs. When it\u2019s inflamed and swollen, it can press against surrounding organs and tissues, causing referred pain that feels like it\u2019s coming from your right kidney, shoulder, or back. This radiating pain is common with hepatic inflammation and should decrease as the swelling goes down with diet and weight loss.",
+    faq_q12: "How do I know if it's working?",
+    faq_a12: "Signs of progress include: reduced pain and discomfort in the upper right abdomen, more energy, better sleep, weight loss, and improved digestion. For medical confirmation, ask your doctor for blood tests (ALT, AST liver enzymes should decrease) and an ultrasound or FibroScan after 3\u20136 months. Don\u2019t rely on how you feel alone \u2014 get tested.",
+    faq_q13: "Can coffee really help my liver?",
+    faq_a13: "Yes \u2014 this is one of the most well-supported findings in liver research. Multiple studies show that 3 cups/day of black unsweetened coffee reduces liver fibrosis progression, lowers NAFLD risk, and has hepatoprotective effects through its polyphenols and antioxidants. The key is <strong>no sugar, no cream, no flavored syrups</strong>. Sweetened coffee drinks have the opposite effect.",
     lang_btn: "ES",
     lang_title: "Cambiar a Espa\u00f1ol",
   },
@@ -216,6 +251,41 @@ const ui = {
     badge_forbidden: "Evitar",
     no_results_1: "No se encontraron resultados para",
     no_results_2: "En caso de duda, evita el alimento durante la recuperaci\u00f3n y consulta a tu m\u00e9dico.",
+    why_title: "Por Qu\u00e9 Funciona",
+    why_1_title: "Tu H\u00edgado Est\u00e1 Sobrecargado",
+    why_1_text: "Cuando comes az\u00facar, carbohidratos refinados y grasas no saludables, tu h\u00edgado los convierte en grasa. Con el tiempo, la grasa se acumula en el h\u00edgado, causando inflamaci\u00f3n, hinchaz\u00f3n y dolor que puede irradiarse a los \u00f3rganos circundantes.",
+    why_2_title: "Esta Dieta Elimina la Causa",
+    why_2_text: "Al eliminar la fructosa, los alimentos procesados y las grasas saturadas, dejas de alimentar el ciclo que crea grasa hep\u00e1tica. Tu h\u00edgado finalmente puede comenzar a limpiar la grasa acumulada en lugar de agregar m\u00e1s.",
+    why_3_title: "Estos Alimentos Curan Activamente",
+    why_3_text: "El pescado omega-3, el aceite de oliva, las verduras y especias como la c\u00farcuma no solo evitan el da\u00f1o \u2014 reducen activamente la inflamaci\u00f3n, bajan las enzimas hep\u00e1ticas (ALT/AST) y ayudan a tu h\u00edgado a repararse. Estudios muestran que 7% de p\u00e9rdida de peso puede resolver la inflamaci\u00f3n por completo.",
+    tab_faq: "Preguntas",
+    faq_title: "Preguntas Frecuentes",
+    faq_q1: "\u00bfCu\u00e1nto tiempo hasta que desaparezca el dolor?",
+    faq_a1: "La mayor\u00eda de las personas empiezan a sentir menos dolor dentro de 2\u20134 semanas de cambios estrictos en la dieta a medida que la inflamaci\u00f3n comienza a disminuir. Sin embargo, la recuperaci\u00f3n completa toma 2\u20136 meses dependiendo de la gravedad. El h\u00edgado es uno de los pocos \u00f3rganos que puede regenerarse, pero necesita tiempo y las condiciones adecuadas. Si el dolor empeora o no mejora despu\u00e9s de 4 semanas, consulta a tu m\u00e9dico.",
+    faq_q2: "\u00bfEsta dieta es para siempre?",
+    faq_a2: "No. Esta es una <strong>dieta estricta de recuperaci\u00f3n</strong> por 2\u20136 meses mientras tu h\u00edgado sana. Despu\u00e9s de la recuperaci\u00f3n, puedes hacer la transici\u00f3n a una dieta mediterr\u00e1nea regular que es menos restrictiva pero a\u00fan evita alimentos procesados, az\u00facar excesiva y alcohol. Algunos alimentos prohibidos pueden reintroducirse en peque\u00f1as cantidades una vez que tus enzimas hep\u00e1ticas se normalicen. Trabaja con tu m\u00e9dico para determinar cu\u00e1ndo.",
+    faq_q3: "\u00bfQu\u00e9 pasa si me equivoco y como algo prohibido?",
+    faq_a3: "Una mala comida no va a deshacer tu progreso. El da\u00f1o a tu h\u00edgado ocurri\u00f3 durante meses o a\u00f1os, no por una sola comida. Lo que importa es el patr\u00f3n general. Si te equivocas, no te castigues \u2014 simplemente vuelve a la dieta de recuperaci\u00f3n en tu siguiente comida. La meta es consistencia, no perfecci\u00f3n.",
+    faq_q4: "\u00bfPor qu\u00e9 el jugo de fruta est\u00e1 prohibido si la fruta entera est\u00e1 bien?",
+    faq_a4: "Cuando comes una naranja entera, la fibra ralentiza la absorci\u00f3n de fructosa, dando tiempo a tu h\u00edgado para procesarla gradualmente. Un vaso de jugo de naranja elimina la fibra y entrega un golpe concentrado de fructosa directo a tu h\u00edgado \u2014 metab\u00f3licamente, es casi id\u00e9ntico al refresco. Un vaso de jugo puede contener el az\u00facar de 4\u20136 naranjas. Siempre come la fruta entera.",
+    faq_q5: "\u00bfPor qu\u00e9 el refresco diet\u00e9tico tambi\u00e9n est\u00e1 prohibido? No tiene az\u00facar.",
+    faq_a5: "Los endulzantes artificiales alteran las bacterias intestinales, lo que afecta directamente la salud del h\u00edgado a trav\u00e9s del eje intestino-h\u00edgado. Estudios muestran que solo 1 refresco diet\u00e9tico al d\u00eda aumenta el riesgo de EHGNA hasta en un 60%. Tambi\u00e9n enga\u00f1an a tu cuerpo haci\u00e9ndole esperar az\u00facar, lo que puede empeorar la resistencia a la insulina \u2014 un factor clave del h\u00edgado graso. Qu\u00e9date con agua, caf\u00e9 negro y t\u00e9 sin az\u00facar.",
+    faq_q6: "\u00bfPor qu\u00e9 la carne roja est\u00e1 prohibida pero el pollo est\u00e1 bien?",
+    faq_a6: "La carne roja (res, cerdo, cordero) es significativamente m\u00e1s alta en grasa saturada que la pechuga de pollo o pavo sin piel. Investigaciones de la Asociaci\u00f3n Europea para el Estudio del H\u00edgado encontraron que el alto consumo de carne roja est\u00e1 directamente asociado con la progresi\u00f3n de EHGNA y la resistencia a la insulina. Las aves sin piel son lo suficientemente magras para ser seguras durante la recuperaci\u00f3n.",
+    faq_q7: "\u00bfPuedo comer en restaurantes durante la recuperaci\u00f3n?",
+    faq_a7: "Es dif\u00edcil pero posible. La mayor\u00eda de la comida de restaurante se cocina con mantequilla, exceso de aceite y sal. Tus opciones m\u00e1s seguras son: pescado o pollo a la plancha, verduras al vapor, ensaladas con aceite de oliva y vinagre (sin aderezos cremosos), y arroz integral si est\u00e1 disponible. Evita todo lo frito, salsas de crema, canastas de pan y postres. Pregunta c\u00f3mo se preparan las cosas antes de ordenar.",
+    faq_q8: "\u00bfPor qu\u00e9 la miel est\u00e1 prohibida si es natural?",
+    faq_a8: "\u201cNatural\u201d no significa seguro para tu h\u00edgado. La miel es aproximadamente 40% fructosa \u2014 el mismo az\u00facar que hace tan da\u00f1ino al jarabe de ma\u00edz de alta fructosa. Tu h\u00edgado procesa la fructosa de la misma manera sin importar la fuente. El agave es a\u00fan peor con 70\u201390% de fructosa. Durante la recuperaci\u00f3n estricta, todos los endulzantes concentrados deben eliminarse.",
+    faq_q9: "\u00bfNecesito tomar suplementos?",
+    faq_a9: "Esta dieta proporciona la mayor\u00eda de los nutrientes que necesitas. Sin embargo, algunos suplementos tienen evidencia para EHGNA: <strong>Vitamina E</strong> (800 UI/d\u00eda, recomendada por AASLD para pacientes con EHNA no diab\u00e9ticos) y <strong>aceite de pescado omega-3</strong> si no comes suficiente pescado graso. <strong>No te auto-suplementes</strong> \u2014 la vitamina E en dosis altas tiene riesgos. Habla con tu m\u00e9dico sobre lo que es apropiado para tu caso espec\u00edfico.",
+    faq_q10: "\u00bfDebo hacer ejercicio tambi\u00e9n, o la dieta es suficiente?",
+    faq_a10: "Ambos juntos funcionan mucho mejor que solo la dieta. La investigaci\u00f3n muestra que el ejercicio mejora la EHGNA incluso sin p\u00e9rdida de peso al reducir la grasa hep\u00e1tica directamente. Apunta a 150\u2013200 minutos/semana de actividad moderada (caminata r\u00e1pida, ciclismo, nataci\u00f3n). Comienza suavemente si tienes dolor. Incluso caminatas diarias de 20\u201330 minutos hacen una diferencia medible. El entrenamiento de resistencia (pesas, ejercicios con peso corporal) es igualmente efectivo.",
+    faq_q11: "\u00bfPor qu\u00e9 mi dolor de h\u00edgado a veces se siente como dolor de ri\u00f1\u00f3n?",
+    faq_a11: "El h\u00edgado se encuentra en la parte superior derecha del abdomen, debajo de las costillas. Cuando est\u00e1 inflamado e hinchado, puede presionar los \u00f3rganos y tejidos circundantes, causando dolor referido que se siente como si viniera de tu ri\u00f1\u00f3n derecho, hombro o espalda. Este dolor irradiado es com\u00fan con la inflamaci\u00f3n hep\u00e1tica y deber\u00eda disminuir a medida que la hinchaz\u00f3n baje con la dieta y la p\u00e9rdida de peso.",
+    faq_q12: "\u00bfC\u00f3mo s\u00e9 si est\u00e1 funcionando?",
+    faq_a12: "Se\u00f1ales de progreso incluyen: reducci\u00f3n del dolor y molestia en la parte superior derecha del abdomen, m\u00e1s energ\u00eda, mejor sue\u00f1o, p\u00e9rdida de peso y mejor digesti\u00f3n. Para confirmaci\u00f3n m\u00e9dica, pide a tu m\u00e9dico an\u00e1lisis de sangre (las enzimas hep\u00e1ticas ALT, AST deben disminuir) y un ultrasonido o FibroScan despu\u00e9s de 3\u20136 meses. No te f\u00edes solo de c\u00f3mo te sientes \u2014 hazte pruebas.",
+    faq_q13: "\u00bfEl caf\u00e9 realmente puede ayudar a mi h\u00edgado?",
+    faq_a13: "S\u00ed \u2014 este es uno de los hallazgos m\u00e1s respaldados en la investigaci\u00f3n hep\u00e1tica. M\u00faltiples estudios muestran que 3 tazas/d\u00eda de caf\u00e9 negro sin az\u00facar reduce la progresi\u00f3n de fibrosis hep\u00e1tica, disminuye el riesgo de EHGNA y tiene efectos hepatoprotectores a trav\u00e9s de sus polifenoles y antioxidantes. La clave es <strong>sin az\u00facar, sin crema, sin jarabes saborizados</strong>. Las bebidas de caf\u00e9 endulzadas tienen el efecto contrario.",
     lang_btn: "EN",
     lang_title: "Switch to English",
   }
@@ -474,6 +544,86 @@ const foods = [
   { name: "Lard", name_es: "Manteca de Cerdo", category: "forbidden", group: "forbidden-processed", detail: "Animal fat, very high in saturated fat", detail_es: "Grasa animal, muy alta en grasa saturada", tags: ["fat", "cooking", "pork", "grasa", "manteca"] },
   { name: "Whipped Cream", name_es: "Crema Batida", category: "forbidden", group: "forbidden-processed", detail: "High in saturated fat and sugar", detail_es: "Alta en grasa saturada y az\u00facar", tags: ["dairy", "dessert", "fat", "sugar", "crema"] },
   { name: "Sour Cream", name_es: "Crema Agria", category: "forbidden", group: "forbidden-processed", detail: "High in saturated fat. Use low-fat yogurt as substitute.", detail_es: "Alta en grasa saturada. Usar yogur bajo en grasa como sustituto.", tags: ["dairy", "condiment", "fat", "crema"] },
+
+  // ===== ADDITIONAL FOODS — Extended Search Coverage =====
+
+  // More Seafood (safe)
+  { name: "Crab", name_es: "Cangrejo / Jaiba", category: "safe", group: "proteins", detail: "Lean protein, low fat. Not fried or in cream sauces.", detail_es: "Prote\u00edna magra, baja en grasa. No frito ni en salsas cremosas.", tags: ["protein", "seafood", "shellfish", "proteina", "cangrejo", "jaiba"] },
+  { name: "Mussels", name_es: "Mejillones", category: "safe", group: "proteins", detail: "Rich in omega-3, iron, and B12. Steam or boil.", detail_es: "Rico en omega-3, hierro y B12. Al vapor o hervido.", tags: ["protein", "seafood", "shellfish", "proteina", "mejillon"] },
+  { name: "Clams", name_es: "Almejas", category: "safe", group: "proteins", detail: "Very high in iron and B12. Steam, don't fry.", detail_es: "Muy alto en hierro y B12. Al vapor, no freir.", tags: ["protein", "seafood", "shellfish", "proteina", "almeja"] },
+  { name: "Oysters", name_es: "Ostras / Ostiones", category: "safe", group: "proteins", detail: "Rich in zinc and omega-3. Raw or steamed.", detail_es: "Rico en zinc y omega-3. Crudo o al vapor.", tags: ["protein", "seafood", "shellfish", "proteina", "ostra", "ostion"] },
+  { name: "Squid / Calamari (Grilled)", name_es: "Calamar (A la Plancha)", category: "safe", group: "proteins", detail: "Lean protein when grilled. NOT battered/fried.", detail_es: "Prote\u00edna magra a la plancha. NO empanizado/frito.", tags: ["protein", "seafood", "proteina", "calamar"] },
+  { name: "Octopus", name_es: "Pulpo", category: "safe", group: "proteins", detail: "Lean protein, grilled or boiled only.", detail_es: "Prote\u00edna magra, solo a la parrilla o hervido.", tags: ["protein", "seafood", "proteina", "pulpo"] },
+
+  // More Vegetables (safe)
+  { name: "Fennel", name_es: "Hinojo", category: "safe", group: "vegetables", detail: "Aids digestion, anti-inflammatory.", detail_es: "Ayuda a la digesti\u00f3n, antiinflamatorio.", tags: ["vegetable", "verdura", "hinojo"] },
+  { name: "Watercress", name_es: "Berros", category: "safe", group: "vegetables", detail: "Nutrient-dense leafy green.", detail_es: "Verde de hoja denso en nutrientes.", tags: ["vegetable", "leafy green", "verdura", "berro"] },
+  { name: "Okra", name_es: "Okra / Quimbomb\u00f3", category: "safe", group: "vegetables", detail: "Good fiber, low calorie.", detail_es: "Buena fibra, bajo en calor\u00edas.", tags: ["vegetable", "verdura"] },
+  { name: "Jicama", name_es: "J\u00edcama", category: "safe", group: "vegetables", detail: "Crunchy, high fiber, low calorie snack.", detail_es: "Crujiente, alta fibra, snack bajo en calor\u00edas.", tags: ["vegetable", "verdura", "jicama", "snack"] },
+  { name: "Chayote", name_es: "Chayote", category: "safe", group: "vegetables", detail: "Low calorie squash, mild flavor.", detail_es: "Calabaza baja en calor\u00edas, sabor suave.", tags: ["vegetable", "verdura", "chayote"] },
+  { name: "Nopales (Cactus)", name_es: "Nopales", category: "safe", group: "vegetables", detail: "Very low calorie, high fiber. Traditional Mexican food, great for liver health.", detail_es: "Muy bajo en calor\u00edas, alta fibra. Alimento tradicional mexicano, excelente para la salud del h\u00edgado.", tags: ["vegetable", "verdura", "nopal", "cactus"] },
+
+  // Prepared dishes / common searches (safe)
+  { name: "Hummus", name_es: "Hummus", category: "safe", group: "proteins", detail: "Made from chickpeas, olive oil, lemon. Very liver-friendly.", detail_es: "Hecho de garbanzos, aceite de oliva, lim\u00f3n. Muy amigable para el h\u00edgado.", tags: ["snack", "legume", "dip", "hummus", "garbanzo"] },
+  { name: "Guacamole", name_es: "Guacamole", category: "safe", group: "fats", detail: "Avocado-based. Healthy fats and antioxidants. Skip the chips.", detail_es: "A base de aguacate. Grasas saludables y antioxidantes. Sin totopos fritos.", tags: ["snack", "dip", "avocado", "aguacate", "guacamole"] },
+  { name: "Salsa (Fresh Tomato)", name_es: "Salsa (Tomate Fresco)", category: "safe", group: "vegetables", detail: "Fresh tomato, onion, cilantro, lime. Excellent condiment choice.", detail_es: "Tomate fresco, cebolla, cilantro, lim\u00f3n. Excelente opci\u00f3n de condimento.", tags: ["condiment", "sauce", "salsa", "pico de gallo"] },
+  { name: "Vinegar / Balsamic Vinegar", name_es: "Vinagre / Vinagre Bals\u00e1mico", category: "safe", group: "spices", detail: "Good for dressings. May improve insulin sensitivity.", detail_es: "Bueno para aderezos. Puede mejorar la sensibilidad a la insulina.", tags: ["condiment", "dressing", "vinagre", "balsamico"] },
+  { name: "Mustard", name_es: "Mostaza", category: "safe", group: "spices", detail: "Low calorie condiment. Plain yellow or Dijon, no honey mustard.", detail_es: "Condimento bajo en calor\u00edas. Amarilla o Dijon, no mostaza con miel.", tags: ["condiment", "sauce", "mostaza"] },
+  { name: "Hot Sauce (No Sugar)", name_es: "Salsa Picante (Sin Az\u00facar)", category: "safe", group: "spices", detail: "Most plain hot sauces are fine. Check label for sugar.", detail_es: "La mayor\u00eda de salsas picantes simples est\u00e1n bien. Revisar etiqueta por az\u00facar.", tags: ["condiment", "sauce", "hot sauce", "salsa", "picante", "tabasco", "valentina", "cholula"] },
+  { name: "Soy Sauce (Low Sodium)", name_es: "Salsa de Soya (Baja en Sodio)", category: "limited", group: "limited", detail: "Use low-sodium version sparingly. Very high sodium in regular.", detail_es: "Usar versi\u00f3n baja en sodio con moderaci\u00f3n. Muy alto sodio en la regular.", tags: ["condiment", "sauce", "soy sauce", "salsa de soya", "shoyu"] },
+
+  // Common drinks people search for
+  { name: "Sparkling Water / Seltzer", name_es: "Agua Mineral / Con Gas", category: "safe", group: "bev-safe", detail: "Plain sparkling water is fine. No flavored/sweetened versions.", detail_es: "Agua mineral con gas natural est\u00e1 bien. No versiones saborizadas/endulzadas.", tags: ["beverage", "drink", "water", "sparkling", "bebida", "agua mineral", "con gas", "topo chico", "perrier"] },
+  { name: "Coconut Water", name_es: "Agua de Coco", category: "limited", group: "limited", detail: "Natural sugars. Small amounts OK. Check for added sugar on label.", detail_es: "Az\u00facares naturales. Peque\u00f1as cantidades OK. Revisar az\u00facar a\u00f1adida en etiqueta.", tags: ["beverage", "drink", "coconut", "bebida", "agua de coco"] },
+  { name: "Kombucha", name_es: "Kombucha", category: "limited", group: "limited", detail: "Probiotics are good but often high in sugar. Low-sugar brands only, max 1/day.", detail_es: "Probi\u00f3ticos son buenos pero frecuentemente alto en az\u00facar. Solo marcas bajas en az\u00facar, m\u00e1x 1/d\u00eda.", tags: ["beverage", "drink", "fermented", "probiotic", "bebida"] },
+  { name: "Horchata", name_es: "Horchata", category: "forbidden", group: "bev-forbidden", detail: "Very high in sugar. Traditional recipe is loaded with sugar.", detail_es: "Muy alta en az\u00facar. La receta tradicional est\u00e1 cargada de az\u00facar.", tags: ["beverage", "drink", "sugar", "bebida", "horchata", "agua fresca"] },
+  { name: "Aguas Frescas (Sweetened)", name_es: "Aguas Frescas (Endulzadas)", category: "forbidden", group: "bev-forbidden", detail: "Usually loaded with sugar. Make at home with no sugar if desired.", detail_es: "Usualmente cargadas de az\u00facar. Hacer en casa sin az\u00facar si se desea.", tags: ["beverage", "drink", "sugar", "bebida", "agua fresca", "jamaica", "tamarindo"] },
+  { name: "Atole", name_es: "Atole", category: "forbidden", group: "bev-forbidden", detail: "Corn-based, high in sugar and refined starch.", detail_es: "A base de ma\u00edz, alto en az\u00facar y almid\u00f3n refinado.", tags: ["beverage", "drink", "sugar", "bebida", "atole", "champurrado"] },
+
+  // Common Latin American / Hispanic dishes (important for bilingual audience)
+  { name: "Tacos (Grilled Chicken/Fish)", name_es: "Tacos (Pollo/Pescado a la Plancha)", category: "safe", group: "proteins", detail: "With corn tortilla, grilled lean protein, salsa, and veggies. No fried shells.", detail_es: "Con tortilla de ma\u00edz, prote\u00edna magra a la plancha, salsa y verduras. Sin tortillas fritas.", tags: ["meal", "mexican", "taco", "comida"] },
+  { name: "Corn Tortillas", name_es: "Tortillas de Ma\u00edz", category: "limited", group: "limited", detail: "Better than flour tortillas. Moderate portions (2-3 per meal).", detail_es: "Mejor que tortillas de harina. Porciones moderadas (2-3 por comida).", tags: ["grain", "bread", "carb", "tortilla", "maiz"] },
+  { name: "Ceviche", name_es: "Ceviche", category: "safe", group: "proteins", detail: "Fresh fish with citrus, onion, cilantro. Excellent choice.", detail_es: "Pescado fresco con c\u00edtricos, cebolla, cilantro. Excelente opci\u00f3n.", tags: ["seafood", "fish", "meal", "ceviche", "pescado"] },
+  { name: "Carnitas", name_es: "Carnitas", category: "forbidden", group: "forbidden-meats", detail: "Pork fried in its own fat. Very high in saturated fat.", detail_es: "Cerdo frito en su propia grasa. Muy alto en grasa saturada.", tags: ["meat", "pork", "fried", "carne", "cerdo", "carnitas"] },
+  { name: "Chicharr\u00f3n", name_es: "Chicharr\u00f3n", category: "forbidden", group: "forbidden-fried", detail: "Fried pork skin. Extremely high in saturated fat.", detail_es: "Piel de cerdo frita. Extremadamente alto en grasa saturada.", tags: ["meat", "pork", "fried", "snack", "chicharron", "cuerito"] },
+  { name: "Tamales", name_es: "Tamales", category: "forbidden", group: "forbidden-processed", detail: "Made with lard and refined masa. Very high in saturated fat.", detail_es: "Hechos con manteca y masa refinada. Muy alto en grasa saturada.", tags: ["meal", "mexican", "tamal", "comida", "manteca"] },
+  { name: "Enchiladas (Traditional)", name_es: "Enchiladas (Tradicionales)", category: "forbidden", group: "forbidden-processed", detail: "Fried tortillas with cheese and cream. Too much saturated fat.", detail_es: "Tortillas fritas con queso y crema. Demasiada grasa saturada.", tags: ["meal", "mexican", "enchilada", "comida", "queso"] },
+  { name: "Chilaquiles", name_es: "Chilaquiles", category: "forbidden", group: "forbidden-fried", detail: "Fried tortilla chips with cream/cheese. Very high in fat.", detail_es: "Totopos fritos con crema/queso. Muy alto en grasa.", tags: ["meal", "mexican", "breakfast", "chilaquiles", "desayuno", "frito"] },
+  { name: "Pozole", name_es: "Pozole", category: "forbidden", group: "forbidden-meats", detail: "Made with pork. High in saturated fat and sodium.", detail_es: "Hecho con cerdo. Alto en grasa saturada y sodio.", tags: ["meal", "mexican", "soup", "pozole", "cerdo", "sopa"] },
+  { name: "Empanadas (Fried)", name_es: "Empanadas (Fritas)", category: "forbidden", group: "forbidden-fried", detail: "Fried dough with meat/cheese filling. Double damage.", detail_es: "Masa frita con relleno de carne/queso. Doble da\u00f1o.", tags: ["fried", "pastry", "empanada", "frito"] },
+  { name: "Churros", name_es: "Churros", category: "forbidden", group: "forbidden-sugars", detail: "Fried dough coated in sugar. One of the worst combinations.", detail_es: "Masa frita cubierta de az\u00facar. Una de las peores combinaciones.", tags: ["dessert", "fried", "sugar", "churro", "dulce"] },
+  { name: "Flan", name_es: "Flan", category: "forbidden", group: "forbidden-sugars", detail: "Very high in sugar and made with whole eggs/cream.", detail_es: "Muy alto en az\u00facar y hecho con huevos enteros/crema.", tags: ["dessert", "sugar", "dairy", "flan", "dulce", "postre"] },
+  { name: "Tres Leches Cake", name_es: "Pastel de Tres Leches", category: "forbidden", group: "forbidden-sugars", detail: "Soaked in sweetened milks and topped with cream. Extremely high in sugar and fat.", detail_es: "Remojado en leches endulzadas y cubierto de crema. Extremadamente alto en az\u00facar y grasa.", tags: ["dessert", "cake", "sugar", "dairy", "tres leches", "pastel", "dulce", "postre"] },
+
+  // Sushi and Asian food searches
+  { name: "Sushi (Simple Rolls)", name_es: "Sushi (Rollos Simples)", category: "limited", group: "limited", detail: "Fish is good, but white rice and soy sauce add carbs/sodium. Sashimi is better.", detail_es: "El pescado es bueno, pero el arroz blanco y salsa de soya a\u00f1aden carbohidratos/sodio. El sashimi es mejor.", tags: ["meal", "japanese", "fish", "rice", "sushi", "comida"] },
+  { name: "Sashimi", name_es: "Sashimi", category: "safe", group: "proteins", detail: "Plain raw fish, no rice. Excellent source of omega-3.", detail_es: "Pescado crudo sin arroz. Excelente fuente de omega-3.", tags: ["fish", "seafood", "japanese", "sashimi", "omega-3", "pescado"] },
+  { name: "Fried Rice", name_es: "Arroz Frito", category: "forbidden", group: "forbidden-fried", detail: "White rice fried in oil with soy sauce. High carb, sodium, and fat.", detail_es: "Arroz blanco frito en aceite con salsa de soya. Alto en carbohidratos, sodio y grasa.", tags: ["fried", "rice", "chinese", "arroz frito", "frito"] },
+  { name: "Lo Mein / Chow Mein", name_es: "Lo Mein / Chow Mein", category: "forbidden", group: "forbidden-fried", detail: "Fried noodles with oil and soy sauce. High sodium and refined carbs.", detail_es: "Fideos fritos con aceite y salsa de soya. Alto en sodio y carbohidratos refinados.", tags: ["fried", "noodles", "chinese", "fideos", "frito"] },
+
+  // More snacks and common items
+  { name: "Popcorn (Plain Air-Popped)", name_es: "Palomitas (Naturales sin Aceite)", category: "limited", group: "limited", detail: "Plain air-popped only, no butter or salt. Moderate portions.", detail_es: "Solo naturales sin aceite, sin mantequilla ni sal. Porciones moderadas.", tags: ["snack", "popcorn", "palomita", "botana"] },
+  { name: "Rice Cakes (Plain)", name_es: "Tortitas de Arroz (Naturales)", category: "limited", group: "limited", detail: "High glycemic but very low calorie. Plain only, small amounts.", detail_es: "\u00cdndice gluc\u00e9mico alto pero muy bajo en calor\u00edas. Solo naturales, peque\u00f1as cantidades.", tags: ["snack", "rice", "tortita", "arroz", "botana"] },
+  { name: "Peanuts", name_es: "Cacahuates / Man\u00ed", category: "safe", group: "fats", detail: "Good source of plant protein and healthy fats. Unsalted only.", detail_es: "Buena fuente de prote\u00edna vegetal y grasas saludables. Solo sin sal.", tags: ["nut", "snack", "fat", "cacahuate", "mani", "fruto seco"] },
+  { name: "Cashews", name_es: "Nueces de la India / Anacardos", category: "safe", group: "fats", detail: "Good fats and minerals. Unsalted, small handful.", detail_es: "Buenas grasas y minerales. Sin sal, un peque\u00f1o pu\u00f1ado.", tags: ["nut", "snack", "fat", "nuez", "anacardo", "fruto seco"] },
+  { name: "Trail Mix (Unsweetened)", name_es: "Mezcla de Frutos Secos (Sin Az\u00facar)", category: "limited", group: "limited", detail: "Nuts are great but watch for chocolate, yogurt coating, or candy pieces.", detail_es: "Las nueces son excelentes pero cuidado con chocolate, cobertura de yogur o piezas de dulce.", tags: ["snack", "nut", "fruto seco", "botana"] },
+
+  // Other common searches
+  { name: "Coconut (Fresh/Shredded)", name_es: "Coco (Fresco/Rallado)", category: "forbidden", group: "forbidden-processed", detail: "Very high in saturated fat despite being a fruit.", detail_es: "Muy alto en grasa saturada a pesar de ser una fruta.", tags: ["fruit", "fat", "coconut", "coco"] },
+  { name: "Protein Powder (Whey/Plant)", name_es: "Prote\u00edna en Polvo", category: "limited", group: "limited", detail: "Plain unflavored is OK in moderation. Avoid sweetened versions.", detail_es: "Natural sin sabor est\u00e1 bien con moderaci\u00f3n. Evitar versiones endulzadas.", tags: ["protein", "supplement", "proteina", "polvo", "suplemento"] },
+  { name: "Edamame", name_es: "Edamame", category: "safe", group: "proteins", detail: "Young soybeans. High protein, good fiber. Steam or boil.", detail_es: "Soya joven. Alta prote\u00edna, buena fibra. Al vapor o hervido.", tags: ["protein", "soy", "snack", "legume", "proteina", "soya"] },
+  { name: "Seaweed / Nori", name_es: "Algas / Nori", category: "safe", group: "vegetables", detail: "Very low calorie, rich in minerals and iodine.", detail_es: "Muy bajo en calor\u00edas, rico en minerales y yodo.", tags: ["vegetable", "seafood", "verdura", "alga", "nori"] },
+  { name: "Flaxseed Oil", name_es: "Aceite de Linaza", category: "safe", group: "fats", detail: "Plant omega-3 source. Use cold, don't cook with it.", detail_es: "Fuente vegetal de omega-3. Usar en fr\u00edo, no cocinar con \u00e9l.", tags: ["fat", "oil", "omega-3", "aceite", "linaza"] },
+
+  // Desserts people wonder about
+  { name: "Brownies", name_es: "Brownies", category: "forbidden", group: "forbidden-sugars", detail: "Sugar, butter, refined flour, and chocolate. Eliminate completely.", detail_es: "Az\u00facar, mantequilla, harina refinada y chocolate. Eliminar completamente.", tags: ["dessert", "sugar", "baked goods", "dulce", "postre"] },
+  { name: "Pie", name_es: "Pay / Pie", category: "forbidden", group: "forbidden-sugars", detail: "Butter crust with sugar filling. High in saturated fat and sugar.", detail_es: "Costra de mantequilla con relleno azucarado. Alto en grasa saturada y az\u00facar.", tags: ["dessert", "sugar", "baked goods", "pay", "dulce", "postre"] },
+  { name: "Pudding", name_es: "Pud\u00edn", category: "forbidden", group: "forbidden-sugars", detail: "High in sugar, often made with whole milk and cream.", detail_es: "Alto en az\u00facar, frecuentemente hecho con leche entera y crema.", tags: ["dessert", "sugar", "dairy", "pudin", "dulce", "postre"] },
+  { name: "Frozen Yogurt", name_es: "Yogur Helado / Frozen", category: "forbidden", group: "forbidden-sugars", detail: "Appears healthier than ice cream but still very high in sugar.", detail_es: "Parece m\u00e1s saludable que el helado pero sigue siendo muy alto en az\u00facar.", tags: ["dessert", "sugar", "dairy", "frozen", "yogurt", "dulce", "postre"] },
+
+  // Breakfast items people wonder about
+  { name: "Granola (Most)", name_es: "Granola (La Mayor\u00eda)", category: "forbidden", group: "forbidden-refined", detail: "Usually loaded with sugar and oil. Even 'healthy' brands. Check labels.", detail_es: "Usualmente cargada de az\u00facar y aceite. Incluso marcas 'saludables'. Revisar etiquetas.", tags: ["breakfast", "grain", "sugar", "granola", "desayuno"] },
+  { name: "Cereal (Unsweetened Whole Grain)", name_es: "Cereal (Integral Sin Az\u00facar)", category: "limited", group: "limited", detail: "Only truly plain whole-grain cereal with no added sugar. Rare. Check labels.", detail_es: "Solo cereal integral verdaderamente sin az\u00facar a\u00f1adida. Raro. Revisar etiquetas.", tags: ["breakfast", "grain", "cereal", "desayuno"] },
 ];
 
 // ===== RENDER FOOD CARDS INTO GRID SECTIONS =====
@@ -706,6 +856,18 @@ document.getElementById("lang-toggle").addEventListener("click", function () {
   currentLang = currentLang === "en" ? "es" : "en";
   localStorage.setItem("lang", currentLang);
   applyLanguage();
+});
+
+// ===== FAQ ACCORDION =====
+document.querySelectorAll(".faq-question").forEach(btn => {
+  btn.addEventListener("click", function () {
+    const item = this.parentElement;
+    const wasOpen = item.classList.contains("open");
+    // Close all
+    document.querySelectorAll(".faq-item").forEach(i => i.classList.remove("open"));
+    // Toggle clicked
+    if (!wasOpen) item.classList.add("open");
+  });
 });
 
 // ===== INIT =====
