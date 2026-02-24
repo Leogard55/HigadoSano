@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAFLD Recovery Diet Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- DISCLAIMER MODAL -->
+  <div id="disclaimer-modal" class="modal-overlay">
+    <div class="modal">
+      <h2 data-i18n="disclaimer_title">Medical Disclaimer</h2>
+      <p data-i18n="disclaimer_1">This website provides <strong>general dietary information</strong> for Non-Alcoholic Fatty Liver Disease (NAFLD) recovery based on published medical guidelines from the AASLD, EASL, Mayo Clinic, and other sources.</p>
+      <p data-i18n="disclaimer_2"><strong>This is NOT medical advice.</strong> Always consult your hepatologist, gastroenterologist, or registered dietitian before making dietary changes, especially if you are experiencing liver pain or inflammation.</p>
+      <p data-i18n="disclaimer_3">This strict recovery diet is intended for a <strong>2&ndash;6 month period</strong> to help reduce liver inflammation and pain. Individual needs vary.</p>
+      <p data-i18n="disclaimer_4">If you are in severe pain, have jaundice (yellowing skin/eyes), dark urine, or vomiting, <strong>seek emergency medical care immediately</strong>.</p>
+      <button id="accept-disclaimer" class="btn-primary" data-i18n="disclaimer_btn">I Understand &mdash; Enter Site</button>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-content">
+      <button id="lang-toggle" class="lang-btn" title="Cambiar a Espa&ntilde;ol">ES</button>
+      <h1 data-i18n="site_title">NAFLD Recovery Diet</h1>
+      <p class="subtitle" data-i18n="site_subtitle">Strict dietary guide for Non-Alcoholic Fatty Liver Disease recovery (2&ndash;6 months)</p>
+    </div>
+  </header>
+
+  <!-- SEARCH -->
+  <section id="search-section">
+    <div class="container">
+      <h2 data-i18n="search_title">Can I Eat This?</h2>
+      <p data-i18n="search_subtitle">Search for any food or drink to check if it's safe during recovery.</p>
+      <div class="search-wrapper">
+        <input type="text" id="food-search" data-i18n-placeholder="search_placeholder" placeholder="Type a food name... (e.g. salmon, rice, beer, banana)" autocomplete="off">
+        <div id="search-results" class="search-results"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAVIGATION TABS -->
+  <nav id="category-nav">
+    <div class="container">
+      <button class="tab-btn active" data-tab="safe" data-i18n="tab_safe">Safe to Eat</button>
+      <button class="tab-btn" data-tab="limited" data-i18n="tab_limited">Eat in Moderation</button>
+      <button class="tab-btn" data-tab="forbidden" data-i18n="tab_forbidden">Forbidden</button>
+      <button class="tab-btn" data-tab="beverages" data-i18n="tab_beverages">Beverages</button>
+      <button class="tab-btn" data-tab="cooking" data-i18n="tab_cooking">Cooking Methods</button>
+      <button class="tab-btn" data-tab="guidelines" data-i18n="tab_guidelines">Guidelines</button>
+    </div>
+  </nav>
+
+  <!-- CONTENT PANELS -->
+  <main class="container">
+
+    <!-- SAFE FOODS -->
+    <section id="tab-safe" class="tab-content active">
+      <h2 data-i18n="safe_title">Safe Foods &mdash; Eat Freely</h2>
+      <p class="section-intro" data-i18n="safe_intro">These foods actively help your liver recover. Build your meals around them.</p>
+
+      <div class="food-group">
+        <h3 data-i18n="group_vegetables">Vegetables (Non-Starchy) &mdash; Fill 50% of Your Plate</h3>
+        <div class="food-grid" id="grid-safe-vegetables"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_fruits">Fruits &mdash; 2-3 Servings per Day (Berries Preferred)</h3>
+        <div class="food-grid" id="grid-safe-fruits"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_proteins">Proteins &mdash; Lean and Fish-Based</h3>
+        <div class="food-grid" id="grid-safe-proteins"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_grains">Whole Grains &mdash; Unprocessed Only</h3>
+        <div class="food-grid" id="grid-safe-grains"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_fats">Healthy Fats &mdash; Therapeutic, Not Optional</h3>
+        <div class="food-grid" id="grid-safe-fats"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_spices">Spices &amp; Herbs &mdash; Actively Beneficial</h3>
+        <div class="food-grid" id="grid-safe-spices"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_dairy">Dairy &mdash; Low-Fat Only</h3>
+        <div class="food-grid" id="grid-safe-dairy"></div>
+      </div>
+    </section>
+
+    <!-- LIMITED FOODS -->
+    <section id="tab-limited" class="tab-content">
+      <h2 data-i18n="limited_title">Eat in Moderation &mdash; Be Careful With Portions</h2>
+      <p class="section-intro" data-i18n="limited_intro">These foods are not harmful in small amounts but can slow recovery if overeaten.</p>
+      <div class="food-grid" id="grid-limited"></div>
+    </section>
+
+    <!-- FORBIDDEN FOODS -->
+    <section id="tab-forbidden" class="tab-content">
+      <h2 data-i18n="forbidden_title">Forbidden &mdash; Do NOT Eat These</h2>
+      <p class="section-intro" data-i18n="forbidden_intro">These foods actively damage your liver, increase inflammation, and will worsen your pain. Eliminate completely during recovery.</p>
+
+      <div class="food-group">
+        <h3 data-i18n="group_sugars">Sugars &amp; Sweeteners &mdash; Zero Tolerance</h3>
+        <p class="group-warning" data-i18n="sugars_warning">Fructose is metabolized almost exclusively by the liver and directly creates fat in it. This is the single most damaging category.</p>
+        <div class="food-grid" id="grid-forbidden-sugars"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_transfats">Trans Fats &mdash; Absolute Prohibition</h3>
+        <div class="food-grid" id="grid-forbidden-transfats"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_fried">Fried Foods &mdash; Complete Elimination</h3>
+        <div class="food-grid" id="grid-forbidden-fried"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_meats">Processed &amp; Red Meats</h3>
+        <div class="food-grid" id="grid-forbidden-meats"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_refined">Refined Carbohydrates</h3>
+        <div class="food-grid" id="grid-forbidden-refined"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_processed">Highly Processed / Packaged Foods</h3>
+        <div class="food-grid" id="grid-forbidden-processed"></div>
+      </div>
+    </section>
+
+    <!-- BEVERAGES -->
+    <section id="tab-beverages" class="tab-content">
+      <h2 data-i18n="beverages_title">Beverages</h2>
+
+      <div class="food-group">
+        <h3 data-i18n="group_safe_drinks">Safe &amp; Recommended Beverages</h3>
+        <div class="food-grid" id="grid-bev-safe"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_forbidden_drinks">Forbidden Beverages</h3>
+        <div class="food-grid" id="grid-bev-forbidden"></div>
+      </div>
+    </section>
+
+    <!-- COOKING METHODS -->
+    <section id="tab-cooking" class="tab-content">
+      <h2 data-i18n="cooking_title">Cooking Methods</h2>
+
+      <div class="food-group">
+        <h3 data-i18n="group_good_cooking">Recommended Methods</h3>
+        <div class="food-grid" id="grid-cook-safe"></div>
+      </div>
+
+      <div class="food-group">
+        <h3 data-i18n="group_bad_cooking">Forbidden Methods</h3>
+        <div class="food-grid" id="grid-cook-forbidden"></div>
+      </div>
+
+      <div class="cooking-tips">
+        <h3 data-i18n="cooking_tips_title">Cooking Tips</h3>
+        <ul>
+          <li data-i18n="tip_1">Use <strong>extra virgin olive oil</strong> as your primary cooking fat</li>
+          <li data-i18n="tip_2">Season with <strong>turmeric, garlic, ginger, and herbs</strong> instead of salt and butter</li>
+          <li data-i18n="tip_3">When grilling, aim for <strong>medium doneness</strong> &mdash; never well-done or charred</li>
+          <li data-i18n="tip_4">Boiling and grilling (not frying) best preserve <strong>omega-3 content</strong> in seafood</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GUIDELINES -->
+    <section id="tab-guidelines" class="tab-content">
+      <h2 data-i18n="guidelines_title">Recovery Guidelines</h2>
+
+      <div class="guideline-card">
+        <h3 data-i18n="plate_title">The Recovery Plate</h3>
+        <p data-i18n="plate_desc">For each meal during strict recovery, aim for:</p>
+        <div class="plate-visual">
+          <div class="plate-section veggies"><strong>50%</strong><br><span data-i18n="plate_veggies">Non-Starchy Vegetables</span></div>
+          <div class="plate-section protein"><strong>25%</strong><br><span data-i18n="plate_protein">Lean Protein</span><br><small data-i18n="plate_protein_sub">(fatty fish preferred)</small></div>
+          <div class="plate-section grains"><strong>25%</strong><br><span data-i18n="plate_grains">Whole Grains</span><br><small data-i18n="plate_grains_sub">(quinoa, brown rice, oats)</small></div>
+        </div>
+        <p data-i18n="plate_add">Add: a drizzle of extra virgin olive oil, a small portion of nuts or seeds.</p>
+      </div>
+
+      <div class="guideline-card">
+        <h3 data-i18n="targets_title">Daily Targets</h3>
+        <ul class="targets-list">
+          <li data-i18n="target_cal"><strong>Calories:</strong> 1,200&ndash;1,500/day (or 500&ndash;1,000 below your baseline)</li>
+          <li data-i18n="target_sodium"><strong>Sodium:</strong> Under 2,300 mg/day (ideally under 1,500 mg)</li>
+          <li data-i18n="target_sugar"><strong>Added sugars:</strong> As close to zero as possible</li>
+          <li data-i18n="target_satfat"><strong>Saturated fat:</strong> Under 7% of total calories</li>
+          <li data-i18n="target_fiber"><strong>Fiber:</strong> 25&ndash;35 grams/day</li>
+          <li data-i18n="target_omega"><strong>Omega-3 fish:</strong> 2&ndash;3 servings/week minimum</li>
+          <li data-i18n="target_water"><strong>Water:</strong> 8+ glasses per day</li>
+          <li data-i18n="target_coffee"><strong>Coffee:</strong> Up to 3 cups/day (black, unsweetened)</li>
+        </ul>
+      </div>
+
+      <div class="guideline-card">
+        <h3 data-i18n="nutrients_title">Key Nutrients for Liver Recovery</h3>
+        <div class="nutrients-grid">
+          <div class="nutrient">
+            <h4 data-i18n="nutrient_omega_t">Omega-3 Fatty Acids</h4>
+            <p data-i18n="nutrient_omega_d">Reduces liver fat and inflammation. Found in salmon, sardines, walnuts, flaxseeds.</p>
+          </div>
+          <div class="nutrient">
+            <h4 data-i18n="nutrient_vite_t">Vitamin E</h4>
+            <p data-i18n="nutrient_vite_d">Boosts liver's antioxidant defense. Found in sunflower seeds, almonds, spinach, olive oil.</p>
+          </div>
+          <div class="nutrient">
+            <h4 data-i18n="nutrient_fiber_t">Fiber</h4>
+            <p data-i18n="nutrient_fiber_d">Slows sugar absorption, improves insulin sensitivity. Found in oats, legumes, vegetables.</p>
+          </div>
+          <div class="nutrient">
+            <h4 data-i18n="nutrient_poly_t">Polyphenols</h4>
+            <p data-i18n="nutrient_poly_d">Reduce oxidative stress and inflammation. Found in coffee, green tea, berries, olive oil.</p>
+          </div>
+          <div class="nutrient">
+            <h4 data-i18n="nutrient_choline_t">Choline</h4>
+            <p data-i18n="nutrient_choline_d">Supports fat transport out of the liver. Found in eggs, soybeans, chicken, quinoa.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="guideline-card">
+        <h3 data-i18n="weight_title">Weight Loss Goals</h3>
+        <p data-i18n="weight_desc">According to AASLD and EASL medical guidelines:</p>
+        <ul class="targets-list">
+          <li data-i18n="weight_5"><strong>5% weight loss:</strong> Reduces fat in the liver</li>
+          <li data-i18n="weight_7"><strong>7% weight loss:</strong> Can resolve liver inflammation (steatohepatitis)</li>
+          <li data-i18n="weight_10"><strong>10%+ weight loss:</strong> Can result in fibrosis (scarring) regression</li>
+        </ul>
+      </div>
+
+      <div class="guideline-card">
+        <h3 data-i18n="med_title">Diet Pattern: Mediterranean</h3>
+        <p data-i18n="med_desc">The <strong>Mediterranean diet</strong> is the recommended dietary pattern by all major liver associations (AASLD, EASL, AGA). This means:</p>
+        <ul class="targets-list">
+          <li data-i18n="med_1">Abundant vegetables, fruits, legumes, and whole grains</li>
+          <li data-i18n="med_2">Olive oil as the primary fat source</li>
+          <li data-i18n="med_3">Fish and seafood 2-3 times per week</li>
+          <li data-i18n="med_4">Moderate poultry and dairy</li>
+          <li data-i18n="med_5">Minimal red meat and sweets</li>
+          <li data-i18n="med_6">Herbs and spices for flavor instead of salt</li>
+        </ul>
+      </div>
+
+      <div class="guideline-card warning-card">
+        <h3 data-i18n="emergency_title">Emergency Signs &mdash; Seek Medical Help Immediately</h3>
+        <ul class="targets-list">
+          <li data-i18n="emerg_1">Yellowing of skin or eyes (jaundice)</li>
+          <li data-i18n="emerg_2">Dark brown or cola-colored urine</li>
+          <li data-i18n="emerg_3">Severe abdominal pain that worsens suddenly</li>
+          <li data-i18n="emerg_4">Persistent vomiting</li>
+          <li data-i18n="emerg_5">Confusion or disorientation</li>
+          <li data-i18n="emerg_6">Swelling in legs or abdomen</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p class="disclaimer-footer" data-i18n="footer_disclaimer"><strong>Disclaimer:</strong> This site provides general dietary information based on published medical guidelines from the AASLD, EASL, Mayo Clinic, NIDDK, American Liver Foundation, and peer-reviewed research. This is NOT medical advice. Always consult your healthcare provider.</p>
+      <p class="sources-footer" data-i18n="footer_sources">
+        <strong>Sources:</strong> AASLD Practice Guidelines | EASL-EASD-EASO Guidelines | NIDDK | American Liver Foundation | Mayo Clinic | AGA Clinical Practice Update | Peer-reviewed literature (PMC/PubMed)
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
